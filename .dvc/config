@@ -1,0 +1,4 @@
+[core]
+    remote = connected
+['remote "connected"']
+    url = ../storage
