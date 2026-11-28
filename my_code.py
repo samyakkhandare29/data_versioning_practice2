@@ -16,8 +16,8 @@ new_row_loc = {'rakesh': 'V2', 'Age': 20, 'City': 'Nagpur'}
 df.loc[len(df.index)] = new_row_loc
 
 # # Adding new row to df for V3
-# new_row_loc2 = {'Name': 'V3', 'Age': 30, 'City': 'Pune'}
-# df.loc[len(df.index)] = new_row_loc2
+new_row_loc2 = {'Name': 'V3', 'Age': 30, 'City': 'Pune'}
+df.loc[len(df.index)] = new_row_loc2
 
 # # Adding new row to df for V4
 # new_row_loc3 = {'Name': 'V4', 'Age': 26, 'City': 'Delhi'}
